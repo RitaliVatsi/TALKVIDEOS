@@ -1,0 +1,73 @@
+# ---- Model weights / checkpoints ----
+*.pt
+*.pt.*
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.bin
+*.npz
+*.h5
+*.pkl
+*.pack
+*.idx
+
+# ---- Media / large binary data ----
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.mp4
+*.mov
+*.avi
+*.wav
+*.mp3
+*.flac
+*.npy
+
+# ---- Data dumps / logs (not code) ----
+*.tsv
+*.csv
+*.wandb
+*.log
+*.uid
+*.sample
+
+# ---- Paper source / figures (not code) ----
+*.tex
+*.pdf
+/neurips_paper.md
+/paper_draft.md
+/*.png
+
+# ---- Python / notebook caches ----
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ---- Large data / cache / output directories ----
+/hf_cache/
+/results/
+/figures/
+/dataset/audio/
+/dataset/frames/
+/dataset/frames_anon/
+/dataset/frames_anon_face/
+/dataset/frames_face/
+/dataset/videos/
+/dataset/comparisons/
+/dataset/transcripts/
+/dataset/english_metadata.json
+/dataset/safeear/checkpoints/
+/dataset/safeear/data/
+/dataset/safeear/features/
+/dataset/safeear/model_zoos/
+/SafeEar/datas/
+/SafeEar/model_zoos/
+/SafeEar/Exps/
+/SafeEar/assert/
+/face/models/
+/face/face_anon_simple/.ipynb_checkpoints/
+/face/face_anon_simple/examples/
+/face/face_anon_simple/my_dataset/
